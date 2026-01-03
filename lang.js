@@ -1,0 +1,2 @@
+const texts = { en: { slogan: "Your Journey Starts With Us.", book: "Book a Car", why: "Why Choose Us", reliable: "Reliable vehicles & professional service", }, es: { slogan: "Tu viaje comienza con nosotros.", book: "Reservar un auto", why: "Por qué elegirnos", reliable: "Vehículos confiables y servicio profesional", } };
+function setLang(lang) { document.querySelectorAll("[data-key]").forEach(el => { el.textContent = texts[lang][el.dataset.key]; }); }

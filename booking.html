@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Casablanca Auto Rentals - Book a Car</title>
+<link rel="stylesheet" href="css/style.css" />
+<script src="js/lang.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="logo">Casablanca Auto Rentals</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="fleet.html">Fleet</a>
+    <a href="booking.html">Book</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('es')">ES</button>
+  </nav>
+</header>
+<section class="section">
+<h2>Book Your Car / Reservar un Auto</h2>
+<form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+  <label>Full Name / Nombre Completo</label>
+  <input type="text" name="name" required>
+  <label>Email</label>
+  <input type="email" name="email" required>
+  <label>Phone / Teléfono</label>
+  <input type="tel" name="phone" required>
+  <label>Pickup Location / Lugar de Recogida</label>
+  <select name="pickup" required>
+    <option value="airport">Airport / Aeropuerto</option>
+    <option value="city">City / Ciudad</option>
+  </select>
+  <label>Return Location / Lugar de Devolución</label>
+  <select name="return" required>
+    <option value="airport">Airport / Aeropuerto</option>
+    <option value="city">City / Ciudad</option>
+  </select>
+  <label>Pickup Date / Fecha de Recogida</label>
+  <input type="date" name="pickup_date" required>
+  <label>Return Date / Fecha de Devolución</label>
+  <input type="date" name="return_date" required>
+  <label>Vehicle / Vehículo</label>
+  <select name="vehicle" required>
+    <option value="economy">Economy / Económico</option>
+    <option value="suv">SUV</option>
+    <option value="premium">Premium</option>
+  </select>
+  <label>Additional Notes / Notas Adicionales</label>
+  <textarea name="notes"></textarea>
+  <button type="submit" class="btn">Submit / Enviar</button>
+</form>
+</section>
+<footer>
+<p>© 2026 Casablanca Auto Rentals. All rights reserved.</p>
+</footer>
+<a class="whatsapp" href="https://wa.me/1XXXXXXXXXX">WhatsApp</a>
+</body>
+</html>
